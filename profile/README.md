@@ -8,10 +8,15 @@
 </picture>
 </a>
 
-**SONQIRA is an AI desktop assistant for meetings and lectures.**<br>
-It transcribes conversations live and answers your questions about what was said.
+<br>
 
-[**sonqira.com**](https://sonqira.com) &nbsp;&nbsp;·&nbsp;&nbsp; [**Product**](https://github.com/SONQIRA/sonqira) &nbsp;&nbsp;·&nbsp;&nbsp; [**Contact**](mailto:info@sonqira.com)
+**SONQIRA is an AI meeting assistant for Windows.**<br>
+It transcribes meetings and lectures live and answers your questions about what was said.<br>
+**Coming soon.**
+
+<br>
+
+[**sonqira.com**](https://sonqira.com) &nbsp;&nbsp;·&nbsp;&nbsp; [**Product repository**](https://github.com/SONQIRA/sonqira) &nbsp;&nbsp;·&nbsp;&nbsp; [**Contact**](mailto:info@sonqira.com)
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="../assets/branding/divider-dark.svg">
