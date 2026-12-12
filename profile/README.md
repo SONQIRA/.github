@@ -14,7 +14,7 @@ It transcribes meetings and lectures live and answers your questions about what 
 
 <br>
 
-[**sonqira.com**](https://sonqira.com) &nbsp;&nbsp;·&nbsp;&nbsp; [**Product repository**](https://github.com/SONQIRA/sonqira) &nbsp;&nbsp;·&nbsp;&nbsp; [**Contact**](https://sonqira.com/contact)
+[**sonqira.com**](https://sonqira.com) &nbsp;&nbsp;·&nbsp;&nbsp; [**Product repository**](https://github.com/SONQIRA/sonqira) &nbsp;&nbsp;·&nbsp;&nbsp; [**Product showcase**](https://github.com/SONQIRA/sonqira/blob/main/SHOWCASE.md) &nbsp;&nbsp;·&nbsp;&nbsp; [**Contact**](https://sonqira.com/contact)
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="../assets/branding/divider-dark.svg">
